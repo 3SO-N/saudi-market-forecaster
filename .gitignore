@@ -1,0 +1,23 @@
+# Environment
+.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+
+# Model checkpoints (large binary files)
+models/
+*.pt
+*.pth
+
+# Data and outputs
+data/
+outputs/
+logs/
+
+# OS
+.DS_Store
+Thumbs.db

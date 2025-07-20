@@ -1,0 +1,7 @@
+yfinance>=0.2.36
+pandas
+numpy
+torch
+scikit-learn
+matplotlib
+pandas-ta>=0.3.14b
